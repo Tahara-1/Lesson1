@@ -1,0 +1,66 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+.app {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
+}
+
+h1 { margin: 0 0 16px; font-size: 1.5rem; }
+
+#todo-form { display: flex; gap: 8px; }
+#todo-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: .95rem;
+  background: #2563eb;
+  color: #fff;
+}
+button:hover { background: #1d4ed8; }
+
+.filters { display: flex; gap: 6px; margin: 16px 0 8px; }
+.filters button { background: #e5e7eb; color: #374151; padding: 6px 12px; }
+.filters button.active { background: #2563eb; color: #fff; }
+
+ul { list-style: none; margin: 0; padding: 0; }
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 4px;
+  border-bottom: 1px solid #f0f0f0;
+}
+li span { flex: 1; word-break: break-all; }
+li.done span { text-decoration: line-through; color: #9ca3af; }
+li .delete { background: transparent; color: #ef4444; padding: 4px 8px; }
+li .delete:hover { background: #fee2e2; }
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  font-size: .9rem;
+  color: #6b7280;
+}
+#clear-done { background: transparent; color: #6b7280; padding: 4px 8px; }
+#clear-done:hover { background: #f3f4f6; }
